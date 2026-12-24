@@ -77,9 +77,11 @@ The prices are from store pages in December 2026, so look before you buy. For re
 
 ## Schematic
 
-![Schematic with the balun](docs/schematic.svg)
+![The schematic, drawn in KiCad](hardware/homebrew-vna-schematic.png)
 
-- The same as a **KiCad project**, a PDF and a parts list: [hardware/](hardware/README.md)
+The balun (T1) and its SMA socket (J2) are crossed out because mine are off right now. For antennas they go on A and B; for parts and short cables you do not need them.
+
+- The **KiCad project**, a PDF and a parts list: [hardware/](hardware/README.md)
 - Which wire goes where, as a picture: [build guide](docs/build-guide.md)
 - Everything on one page, to pass around: [one-page.png](docs/pictures/one-page.png)
 
