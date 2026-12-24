@@ -1,0 +1,18 @@
+# your own readings, tables and the Pico's key: never into git
+/data/
+wifi.json
+phones.json
+
+__pycache__/
+*.pyc
+.venv/
+.mcp.json
+
+# KiCad: how the windows stood on your own screen
+*.kicad_prl
+*-backups/
+~*.lck
+
+# what the tools make
+/build/
+/dist/

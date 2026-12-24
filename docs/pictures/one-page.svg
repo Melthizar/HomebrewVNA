@@ -1,0 +1,101 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 1010" width="1280" height="1010" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">
+<title>Antenna analyzer from a Raspberry Pi Pico W: schematic</title>
+<rect x="1" y="1" width="1278" height="1008" rx="10" fill="#ffffff" stroke="#c9d0d8" stroke-width="2"/>
+<text x="40" y="52" font-size="27" fill="#1d2126" text-anchor="start" font-weight="700">Antenna analyzer from a Raspberry Pi Pico W, 1 to 54 MHz</text>
+<text x="40" y="82" font-size="17" fill="#5b6673" text-anchor="start" font-weight="400">Schematic, wired as it is today. A Pico W, two resistors and three wires; nothing else.</text>
+<rect x="60" y="120" width="330" height="470" rx="6" fill="#f3f6f9" stroke="#1d2126" stroke-width="2.5"/>
+<text x="80" y="152" font-size="19" fill="#1d2126" text-anchor="start" font-weight="700">U1</text>
+<text x="80" y="176" font-size="17" fill="#1d2126" text-anchor="start" font-weight="400">Raspberry Pi Pico W (RP2040)</text>
+<text x="80" y="198" font-size="15" fill="#5b6673" text-anchor="start" font-weight="400">MicroPython, no ground pin used</text>
+<text x="378" y="246" font-size="17" fill="#1d2126" text-anchor="end" font-weight="700">GP14</text>
+<text x="80" y="245" font-size="15" fill="#5b6673" text-anchor="start" font-weight="400">PIO output: tone</text>
+<polyline points="390.0,240.0 440.0,240.0" fill="none" stroke="#1d2126" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="415" y="232" font-size="14" fill="#5b6673" text-anchor="middle" font-weight="400">19</text>
+<text x="378" y="306" font-size="17" fill="#1d2126" text-anchor="end" font-weight="700">GP26</text>
+<text x="80" y="305" font-size="15" fill="#5b6673" text-anchor="start" font-weight="400">ADC0: samples A</text>
+<polyline points="390.0,300.0 440.0,300.0" fill="none" stroke="#1d2126" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="415" y="292" font-size="14" fill="#5b6673" text-anchor="middle" font-weight="400">31</text>
+<text x="378" y="381" font-size="17" fill="#1d2126" text-anchor="end" font-weight="700">GP13</text>
+<text x="80" y="380" font-size="15" fill="#5b6673" text-anchor="start" font-weight="400">PIO output: copy of the tone</text>
+<polyline points="390.0,375.0 440.0,375.0" fill="none" stroke="#1d2126" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="415" y="367" font-size="14" fill="#5b6673" text-anchor="middle" font-weight="400">17</text>
+<text x="378" y="431" font-size="17" fill="#1d2126" text-anchor="end" font-weight="700">GP28</text>
+<text x="80" y="430" font-size="15" fill="#5b6673" text-anchor="start" font-weight="400">ADC2: samples the copy</text>
+<polyline points="390.0,425.0 440.0,425.0" fill="none" stroke="#1d2126" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="415" y="417" font-size="14" fill="#5b6673" text-anchor="middle" font-weight="400">34</text>
+<text x="378" y="506" font-size="17" fill="#1d2126" text-anchor="end" font-weight="700">GP27</text>
+<text x="80" y="505" font-size="15" fill="#5b6673" text-anchor="start" font-weight="400">ADC1: samples B</text>
+<polyline points="390.0,500.0 440.0,500.0" fill="none" stroke="#1d2126" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="415" y="492" font-size="14" fill="#5b6673" text-anchor="middle" font-weight="400">32</text>
+<text x="378" y="566" font-size="17" fill="#1d2126" text-anchor="end" font-weight="700">GP15</text>
+<text x="80" y="565" font-size="15" fill="#5b6673" text-anchor="start" font-weight="400">PIO output: tone, inverted</text>
+<polyline points="390.0,560.0 440.0,560.0" fill="none" stroke="#1d2126" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="415" y="552" font-size="14" fill="#5b6673" text-anchor="middle" font-weight="400">20</text>
+<polyline points="440.0,240.0 480.0,240.0" fill="none" stroke="#d4362c" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="480.0,240.0 489.0,240.0 495.0,227.0 507.0,253.0 519.0,227.0 531.0,253.0 543.0,227.0 555.0,253.0 561.0,240.0 570.0,240.0" fill="none" stroke="#1d2126" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="525" y="214" font-size="18" fill="#1d2126" text-anchor="middle" font-weight="700">R1  1 kΩ</text>
+<polyline points="570.0,240.0 690.0,240.0 690.0,372.0 740.0,372.0" fill="none" stroke="#d4362c" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="440.0,300.0 630.0,300.0 630.0,240.0" fill="none" stroke="#d4362c" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="630" cy="240" r="5" fill="#d4362c"/>
+<polyline points="440.0,560.0 480.0,560.0" fill="none" stroke="#2a6fd6" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="480.0,560.0 489.0,560.0 495.0,547.0 507.0,573.0 519.0,547.0 531.0,573.0 543.0,547.0 555.0,573.0 561.0,560.0 570.0,560.0" fill="none" stroke="#1d2126" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="525" y="534" font-size="18" fill="#1d2126" text-anchor="middle" font-weight="700">R2  1 kΩ</text>
+<polyline points="570.0,560.0 690.0,560.0 690.0,428.0 740.0,428.0" fill="none" stroke="#2a6fd6" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="440.0,500.0 630.0,500.0 630.0,560.0" fill="none" stroke="#2a6fd6" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="630" cy="560" r="5" fill="#2a6fd6"/>
+<polyline points="440.0,375.0 510.0,375.0 510.0,425.0 440.0,425.0" fill="none" stroke="#e08614" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="524" y="406" font-size="15" fill="#5b6673" text-anchor="start" font-weight="400">one short wire</text>
+<polyline points="740.0,372.0 742.0,372.3 744.0,373.4 746.0,375.1 748.0,377.3 750.0,380.2 752.0,383.5 754.0,387.3 756.0,391.3 758.0,395.6 760.0,400.0 762.0,404.4 764.0,408.7 766.0,412.7 768.0,416.5 770.0,419.8 772.0,422.7 774.0,424.9 776.0,426.6 778.0,427.7 780.0,428.0 782.0,427.7 784.0,426.6 786.0,424.9 788.0,422.7 790.0,419.8 792.0,416.5 794.0,412.7 796.0,408.7 798.0,404.4 800.0,400.0 802.0,395.6 804.0,391.3 806.0,387.3 808.0,383.5 810.0,380.2 812.0,377.3 814.0,375.1 816.0,373.4 818.0,372.3 820.0,372.0 822.0,372.3 824.0,373.4 826.0,375.1 828.0,377.3 830.0,380.2 832.0,383.5 834.0,387.3 836.0,391.3 838.0,395.6 840.0,400.0 842.0,404.4 844.0,408.7 846.0,412.7 848.0,416.5 850.0,419.8 852.0,422.7 854.0,424.9 856.0,426.6 858.0,427.7 860.0,428.0 862.0,427.7 864.0,426.6 866.0,424.9 868.0,422.7 870.0,419.8 872.0,416.5 874.0,412.7 876.0,408.7 878.0,404.4 880.0,400.0 882.0,395.6 884.0,391.3 886.0,387.3 888.0,383.5 890.0,380.2 892.0,377.3 894.0,375.1 896.0,373.4 898.0,372.3 900.0,372.0 902.0,372.3 904.0,373.4 906.0,375.1 908.0,377.3 910.0,380.2 912.0,383.5 914.0,387.3 916.0,391.3 918.0,395.6 920.0,400.0 922.0,404.4 924.0,408.7 926.0,412.7 928.0,416.5 930.0,419.8 932.0,422.7 934.0,424.9 936.0,426.6 938.0,427.7 940.0,428.0" fill="none" stroke="#d4362c" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="740.0,428.0 742.0,427.7 744.0,426.6 746.0,424.9 748.0,422.7 750.0,419.8 752.0,416.5 754.0,412.7 756.0,408.7 758.0,404.4 760.0,400.0 762.0,395.6 764.0,391.3 766.0,387.3 768.0,383.5 770.0,380.2 772.0,377.3 774.0,375.1 776.0,373.4 778.0,372.3 780.0,372.0 782.0,372.3 784.0,373.4 786.0,375.1 788.0,377.3 790.0,380.2 792.0,383.5 794.0,387.3 796.0,391.3 798.0,395.6 800.0,400.0 802.0,404.4 804.0,408.7 806.0,412.7 808.0,416.5 810.0,419.8 812.0,422.7 814.0,424.9 816.0,426.6 818.0,427.7 820.0,428.0 822.0,427.7 824.0,426.6 826.0,424.9 828.0,422.7 830.0,419.8 832.0,416.5 834.0,412.7 836.0,408.7 838.0,404.4 840.0,400.0 842.0,395.6 844.0,391.3 846.0,387.3 848.0,383.5 850.0,380.2 852.0,377.3 854.0,375.1 856.0,373.4 858.0,372.3 860.0,372.0 862.0,372.3 864.0,373.4 866.0,375.1 868.0,377.3 870.0,380.2 872.0,383.5 874.0,387.3 876.0,391.3 878.0,395.6 880.0,400.0 882.0,404.4 884.0,408.7 886.0,412.7 888.0,416.5 890.0,419.8 892.0,422.7 894.0,424.9 896.0,426.6 898.0,427.7 900.0,428.0 902.0,427.7 904.0,426.6 906.0,424.9 908.0,422.7 910.0,419.8 912.0,416.5 914.0,412.7 916.0,408.7 918.0,404.4 920.0,400.0 922.0,395.6 924.0,391.3 926.0,387.3 928.0,383.5 930.0,380.2 932.0,377.3 934.0,375.1 936.0,373.4 938.0,372.3 940.0,372.0" fill="none" stroke="#2a6fd6" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="840" y="338" font-size="15" fill="#5b6673" text-anchor="middle" font-weight="400">twisted pair, 4 inches,</text>
+<text x="840" y="357" font-size="15" fill="#5b6673" text-anchor="middle" font-weight="400">solid wire</text>
+<polyline points="940.0,372.0 990.0,372.0" fill="none" stroke="#2a6fd6" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="940.0,428.0 990.0,428.0" fill="none" stroke="#d4362c" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="998" cy="372" r="8" fill="#ffffff" stroke="#2a6fd6" stroke-width="3"/>
+<circle cx="998" cy="428" r="8" fill="#ffffff" stroke="#d4362c" stroke-width="3"/>
+<text x="998" y="352" font-size="19" fill="#2a6fd6" text-anchor="middle" font-weight="700">B</text>
+<text x="998" y="462" font-size="19" fill="#d4362c" text-anchor="middle" font-weight="700">A</text>
+<polyline points="1006.0,372.0 1100.0,372.0" fill="none" stroke="#1d2126" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="5 6"/>
+<polyline points="1006.0,428.0 1100.0,428.0" fill="none" stroke="#1d2126" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="5 6"/>
+<rect x="1100" y="335" width="130" height="130" rx="8" fill="#ffffff" stroke="#1d2126" stroke-width="2.5" stroke-dasharray="9 6"/>
+<text x="1165" y="378" font-size="16" fill="#1d2126" text-anchor="middle" font-weight="400">what is</text>
+<text x="1165" y="399" font-size="16" fill="#1d2126" text-anchor="middle" font-weight="700">measured</text>
+<text x="1165" y="424" font-size="14" fill="#5b6673" text-anchor="middle" font-weight="400">part, cable</text>
+<text x="1165" y="442" font-size="14" fill="#5b6673" text-anchor="middle" font-weight="400">or antenna</text>
+<text x="998" y="500" font-size="15" fill="#5b6673" text-anchor="middle" font-weight="400">OPEN, SHORT and 50 Ω are measured</text>
+<text x="998" y="520" font-size="15" fill="#5b6673" text-anchor="middle" font-weight="400">at these two bare ends</text>
+<text x="1010" y="236" font-size="15" fill="#5b6673" text-anchor="middle" font-weight="400">For antennas a 9:1 balun can go in at A and B,</text>
+<text x="1010" y="256" font-size="15" fill="#5b6673" text-anchor="middle" font-weight="400">with an SMA socket on its other side.</text>
+<polyline points="225.0,590.0 225.0,616.0" fill="none" stroke="#1d2126" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="225" y="638" font-size="15" fill="#5b6673" text-anchor="middle" font-weight="400">USB: 5 volts and the data, from a PC (Wi-Fi works too)</text>
+<polyline points="40.0,672.0 1240.0,672.0" fill="none" stroke="#c9d0d8" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="40" y="710" font-size="19" fill="#1d2126" text-anchor="start" font-weight="700">How it works</text>
+<text x="40" y="740" font-size="16" fill="#1d2126" text-anchor="start" font-weight="400">GP14 and GP15 send the same square wave, one inverted:</text>
+<text x="40" y="765" font-size="16" fill="#1d2126" text-anchor="start" font-weight="400">3.3 volts, pins set to 12 mA.</text>
+<text x="40" y="790" font-size="16" fill="#1d2126" text-anchor="start" font-weight="400">After each 1 k resistor the ADC samples the voltage left on</text>
+<text x="40" y="815" font-size="16" fill="#1d2126" text-anchor="start" font-weight="400">that wire. The lower the impedance out there, the less is left.</text>
+<text x="40" y="840" font-size="16" fill="#1d2126" text-anchor="start" font-weight="400">GP28 samples a copy of the tone, as the phase reference.</text>
+<text x="40" y="865" font-size="16" fill="#1d2126" text-anchor="start" font-weight="400">The ADC is far slower than the tone (120 to 480 thousand</text>
+<text x="40" y="890" font-size="16" fill="#1d2126" text-anchor="start" font-weight="400">samples a second over three pins), so it undersamples:</text>
+<text x="40" y="915" font-size="16" fill="#1d2126" text-anchor="start" font-weight="400">1024 samples a pin for each frequency.</text>
+<text x="40" y="940" font-size="16" fill="#1d2126" text-anchor="start" font-weight="400">That gives amplitude and phase, so impedance, SWR and a</text>
+<text x="40" y="965" font-size="16" fill="#1d2126" text-anchor="start" font-weight="400">Smith chart. OPEN, SHORT and 50 Ω calibrate out the wires.</text>
+<text x="530" y="710" font-size="19" fill="#1d2126" text-anchor="start" font-weight="700">What it measured so far</text>
+<text x="530" y="740" font-size="16" fill="#1d2126" text-anchor="start" font-weight="400">100 Ω resistor: SWR 1.98 to 2.07, 1 to 54 MHz</text>
+<text x="550" y="765" font-size="16" fill="#1d2126" text-anchor="start" font-weight="400">(2.00 is right)</text>
+<text x="530" y="790" font-size="16" fill="#1d2126" text-anchor="start" font-weight="400">22 pF capacitor: 24.4 pF with its legs</text>
+<text x="530" y="815" font-size="16" fill="#1d2126" text-anchor="start" font-weight="400">18 inch wire in a loop: 481 nH</text>
+<text x="530" y="840" font-size="16" fill="#1d2126" text-anchor="start" font-weight="400">TV coax, 3 feet 7 inches: reads 3 feet 8</text>
+<text x="530" y="865" font-size="16" fill="#1d2126" text-anchor="start" font-weight="400">Speed: 26 to 41 frequencies a second</text>
+<text x="530" y="890" font-size="16" fill="#1d2126" text-anchor="start" font-weight="400">Top end: above about 57 MHz the ADC input</text>
+<text x="550" y="915" font-size="16" fill="#1d2126" text-anchor="start" font-weight="400">is too weak, so it stops at 54</text>
+<text x="900" y="710" font-size="19" fill="#1d2126" text-anchor="start" font-weight="700">What do you think?</text>
+<text x="900" y="740" font-size="16" fill="#1d2126" text-anchor="start" font-weight="400">1. Is 1 k the best size for R1 and R2?</text>
+<text x="900" y="765" font-size="16" fill="#1d2126" text-anchor="start" font-weight="400">2. Both test wires carry the tone, none is</text>
+<text x="920" y="790" font-size="16" fill="#1d2126" text-anchor="start" font-weight="400">ground. Is there a simple way to feed</text>
+<text x="920" y="815" font-size="16" fill="#1d2126" text-anchor="start" font-weight="400">coax without a balun?</text>
+<text x="900" y="840" font-size="16" fill="#1d2126" text-anchor="start" font-weight="400">3. What would protect GP26 and GP27 from</text>
+<text x="920" y="865" font-size="16" fill="#1d2126" text-anchor="start" font-weight="400">static on an outdoor antenna?</text>
+<text x="900" y="890" font-size="16" fill="#1d2126" text-anchor="start" font-weight="400">4. Where would you put an SMA socket?</text>
+<text x="900" y="915" font-size="16" fill="#1d2126" text-anchor="start" font-weight="400">5. Is there a cheap way past 54 MHz?</text>
+</svg>

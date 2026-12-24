@@ -1,0 +1,7 @@
+"Part","Value","What","Not fitted"
+"J1","Test port","two screws, or an SMA socket: A on the pin, B on the outside, never on the Pico's ground",""
+"J2","SMA","the antenna's cable","DNP"
+"R1","1k","1 %, 1/4 W",""
+"R2","1k","1 %, 1/4 W",""
+"T1","9:1 balun","450 to 50 Ω, 1 to 54 MHz","DNP"
+"U1","Raspberry Pi Pico W","RP2040 module with Wi-Fi, running MicroPython",""

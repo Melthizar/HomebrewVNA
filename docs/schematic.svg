@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1060 610" width="1060" height="610" role="img" aria-label="Schematic: a Pico W, two 1 k resistors, a 9:1 balun and an SMA socket" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">
+<title>Schematic: a Pico W, two 1 k resistors, a 9:1 balun and an SMA socket</title>
+<rect x="1" y="1" width="1058" height="608" rx="10" fill="#ffffff" stroke="#c9d0d8" stroke-width="2"/>
+<text x="40" y="48" font-size="24" fill="#1d2126" text-anchor="start" font-weight="700">Homebrew VNA: schematic</text>
+<rect x="50" y="100" width="200" height="430" rx="6" fill="#f3f6f9" stroke="#1d2126" stroke-width="2.5"/>
+<text x="150" y="134" font-size="18" fill="#1d2126" text-anchor="middle" font-weight="700">U1</text>
+<text x="150" y="158" font-size="17" fill="#1d2126" text-anchor="middle" font-weight="400">Raspberry Pi Pico W</text>
+<text x="238" y="206" font-size="17" fill="#1d2126" text-anchor="end" font-weight="700">GP14</text>
+<text x="64" y="205" font-size="14" fill="#5b6673" text-anchor="start" font-weight="400">tone up</text>
+<polyline points="250.0,200.0 290.0,200.0" fill="none" stroke="#1d2126" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="270" y="193" font-size="13" fill="#5b6673" text-anchor="middle" font-weight="400">19</text>
+<text x="238" y="256" font-size="17" fill="#1d2126" text-anchor="end" font-weight="700">GP26</text>
+<text x="64" y="255" font-size="14" fill="#5b6673" text-anchor="start" font-weight="400">looks</text>
+<polyline points="250.0,250.0 290.0,250.0" fill="none" stroke="#1d2126" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="270" y="243" font-size="13" fill="#5b6673" text-anchor="middle" font-weight="400">31</text>
+<text x="238" y="321" font-size="17" fill="#1d2126" text-anchor="end" font-weight="700">GP13</text>
+<text x="64" y="320" font-size="14" fill="#5b6673" text-anchor="start" font-weight="400">copy of the tone</text>
+<polyline points="250.0,315.0 290.0,315.0" fill="none" stroke="#1d2126" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="270" y="308" font-size="13" fill="#5b6673" text-anchor="middle" font-weight="400">17</text>
+<text x="238" y="371" font-size="17" fill="#1d2126" text-anchor="end" font-weight="700">GP28</text>
+<text x="64" y="370" font-size="14" fill="#5b6673" text-anchor="start" font-weight="400">looks at the copy</text>
+<polyline points="250.0,365.0 290.0,365.0" fill="none" stroke="#1d2126" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="270" y="358" font-size="13" fill="#5b6673" text-anchor="middle" font-weight="400">34</text>
+<text x="238" y="436" font-size="17" fill="#1d2126" text-anchor="end" font-weight="700">GP27</text>
+<text x="64" y="435" font-size="14" fill="#5b6673" text-anchor="start" font-weight="400">looks</text>
+<polyline points="250.0,430.0 290.0,430.0" fill="none" stroke="#1d2126" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="270" y="423" font-size="13" fill="#5b6673" text-anchor="middle" font-weight="400">32</text>
+<text x="238" y="486" font-size="17" fill="#1d2126" text-anchor="end" font-weight="700">GP15</text>
+<text x="64" y="485" font-size="14" fill="#5b6673" text-anchor="start" font-weight="400">tone down</text>
+<polyline points="250.0,480.0 290.0,480.0" fill="none" stroke="#1d2126" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="270" y="473" font-size="13" fill="#5b6673" text-anchor="middle" font-weight="400">20</text>
+<polyline points="290.0,200.0 330.0,200.0" fill="none" stroke="#d4362c" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="330" y="187" width="80" height="26" rx="6" fill="#ffffff" stroke="#1d2126" stroke-width="2.5"/>
+<text x="370" y="176" font-size="17" fill="#1d2126" text-anchor="middle" font-weight="700">R1</text>
+<text x="370" y="236" font-size="17" fill="#5b6673" text-anchor="middle" font-weight="400">1 kΩ</text>
+<polyline points="410.0,200.0 560.0,200.0 560.0,300.0 725.0,300.0" fill="none" stroke="#d4362c" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="290.0,250.0 480.0,250.0 480.0,200.0" fill="none" stroke="#d4362c" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="480" cy="200" r="5" fill="#d4362c"/>
+<polyline points="290.0,480.0 330.0,480.0" fill="none" stroke="#2a6fd6" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="330" y="467" width="80" height="26" rx="6" fill="#ffffff" stroke="#1d2126" stroke-width="2.5"/>
+<text x="370" y="456" font-size="17" fill="#1d2126" text-anchor="middle" font-weight="700">R2</text>
+<text x="370" y="516" font-size="17" fill="#5b6673" text-anchor="middle" font-weight="400">1 kΩ</text>
+<polyline points="410.0,480.0 560.0,480.0 560.0,380.0 725.0,380.0" fill="none" stroke="#2a6fd6" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="290.0,430.0 480.0,430.0 480.0,480.0" fill="none" stroke="#2a6fd6" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="480" cy="480" r="5" fill="#2a6fd6"/>
+<polyline points="290.0,315.0 350.0,315.0 350.0,365.0 290.0,365.0" fill="none" stroke="#f0962a" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="362" y="346" font-size="15" fill="#5b6673" text-anchor="start" font-weight="400">one short wire</text>
+<text x="640" y="345" font-size="15" fill="#5b6673" text-anchor="middle" font-weight="400">2 to 4 inches, twisted</text>
+<polyline points="725.0,300.0 740.0,300.0" fill="none" stroke="#d4362c" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="725.0,380.0 740.0,380.0" fill="none" stroke="#2a6fd6" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M740,300 a10.00,10.00 0 0 1 0,20.00 a10.00,10.00 0 0 1 0,20.00 a10.00,10.00 0 0 1 0,20.00 a10.00,10.00 0 0 1 0,20.00" fill="none" stroke="#1d2126" stroke-width="2.5"/>
+<polyline points="768.0,296.0 768.0,384.0" fill="none" stroke="#1d2126" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="776.0,296.0 776.0,384.0" fill="none" stroke="#1d2126" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M804,300 a10.00,10.00 0 0 0 0,20.00 a10.00,10.00 0 0 0 0,20.00 a10.00,10.00 0 0 0 0,20.00 a10.00,10.00 0 0 0 0,20.00" fill="none" stroke="#1d2126" stroke-width="2.5"/>
+<text x="772" y="248" font-size="18" fill="#1d2126" text-anchor="middle" font-weight="700">T1</text>
+<text x="772" y="270" font-size="17" fill="#1d2126" text-anchor="middle" font-weight="400">9 : 1 balun</text>
+<text x="735" y="408" font-size="15" fill="#5b6673" text-anchor="middle" font-weight="400">450 Ω</text>
+<text x="812" y="408" font-size="15" fill="#5b6673" text-anchor="middle" font-weight="400">50 Ω</text>
+<polyline points="804.0,300.0 890.0,300.0 890.0,326.0" fill="none" stroke="#1d2126" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="890" cy="336" r="20" fill="#ffffff" stroke="#1d2126" stroke-width="2.5"/>
+<circle cx="890" cy="336" r="5" fill="#1d2126"/>
+<polyline points="890.0,326.0 890.0,336.0" fill="none" stroke="#1d2126" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="804.0,380.0 890.0,380.0 890.0,356.0" fill="none" stroke="#1d2126" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="890" y="252" font-size="18" fill="#1d2126" text-anchor="middle" font-weight="700">J1</text>
+<text x="890" y="274" font-size="15" fill="#1d2126" text-anchor="middle" font-weight="400">SMA: the antenna</text>
+<polyline points="150.0,530.0 150.0,560.0" fill="none" stroke="#1d2126" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="150" y="582" font-size="15" fill="#5b6673" text-anchor="middle" font-weight="400">USB: the PC, or any 5 volt charger</text>
+<text x="400" y="582" font-size="15" fill="#5b6673" text-anchor="start" font-weight="400">The table (OPEN, SHORT, a resistor) is made at J1, so everything left of J1 falls out of the reading.</text>
+</svg>

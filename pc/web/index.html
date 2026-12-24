@@ -1,0 +1,72 @@
+<!doctype html>
+<!-- The antenna bench (bench_app.py serves it). Code written by Anthropic's Claude Opus. -->
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="darkreader-lock">
+<title>Homebrew VNA</title><link rel="stylesheet" href="/ui/theme.css"><link rel="stylesheet" href="/bench.css"><link rel="stylesheet" href="/nano.css"><link rel="stylesheet" href="/jobs.css"></head><body>
+<header class="top"><h1>HOMEBREW VNA</h1><div class="views" id="faces"><button class="sb" data-face="bench">BENCH</button><button class="sb" data-face="nano">NANOVNA</button><button class="sb" data-face="jobs">JOBS</button></div><span class="chip" id="pico">looking for the Pico</span><div class="bar"><i id="part"></i></div><span class="num dim" id="doing"></span><button class="sb" id="phone">PHONE</button></header>
+<div id="trouble" hidden></div>
+<div id="phone-strip" hidden><span id="phone-word"></span><b class="num" id="phone-number"></b><button class="sb" id="phone-open">NEW NUMBER</button><button class="sb" id="phone-close">CLOSE THE DOOR</button><button class="sb" id="phone-forget">FORGET ALL PHONES</button></div>
+<div id="pretend" hidden><span class="cap">PRETEND PICO. ON THE PLUG</span></div>
+<main class="all" id="face-bench">
+  <div class="col left">
+    <section class="box"><div class="cap">THE PICO <small id="python"></small></div><div class="tiles" id="tiles"></div><div class="step" id="newer" hidden><button class="sb" id="newest">NEW PROGRAM</button><p id="newest-word"></p></div></section>
+    <section class="box"><div class="cap">SET IT <small id="table"></small></div>
+      <div class="step"><button class="sb" data-set="open">OPEN</button><p>Nothing on the plug<br><span id="at-open" class="not">not done</span></p></div>
+      <div class="step"><button class="sb" data-set="short">SHORT</button><p>A wire, middle to outside<br><span id="at-short" class="not">not done</span></p></div>
+      <div class="step"><button class="sb" data-set="known">RESISTOR</button><p><input id="ohm" type="number" min="5" max="1000" value="50" aria-label="ohms of the known resistor"> <span id="ohm-word">ohms</span><br><span id="at-known" class="not">not done</span></p></div>
+      <div class="step"><button class="sb" id="proof">PROOF</button><p>One 100: must read 2:1<br><span id="proved" class="not">not done</span></p></div>
+      <div class="step"><button class="sb" data-set="more">ONE MORE</button><p><input id="more-ohm" type="number" min="5" max="1000" value="220" aria-label="ohms of the further resistor"> ohms<br><span id="at-more" class="not">not needed</span></p></div>
+      <div class="step"><button class="sb" id="wire-learn">WIRE</button><p><input id="wire" type="number" min="-20" max="60" step="0.5" value="0" aria-label="inches of extra wire"> inches more<br><span class="not" id="at-wire">none taken out</span></p></div>
+      <p class="say" id="health"></p></section>
+    <section class="box"><div class="cap">MEASURE <small>MHz</small></div>
+      <form class="aim" id="aim"><label for="target">my frequency</label><input id="target" type="number" step="any" min="1" max="54" placeholder="27.185"><button class="sb">GO</button></form>
+      <div class="keys" id="bands"></div>
+      <div class="span"><label>from<input id="from" type="number" step="0.1" value="2"></label><label>to<input id="to" type="number" step="0.1" value="30"></label><label>points<input id="points" type="number" min="2" max="401" value="101"></label></div>
+      <div class="keys big"><button class="sb" id="again">NONSTOP</button><button class="sb" id="careful">CAREFUL</button><button class="sb" id="start">START</button><button class="sb" id="stop">STOP</button></div>
+      <p class="say" id="told"></p></section>
+  </div>
+  <div class="answer">
+    <section class="box star"><div class="cap"><span id="at">SWR AT ITS BEST</span><span id="swr-word"></span></div><b id="swr">--</b>
+      <div class="scale"><i id="mark"></i></div><div class="marks"><span>1</span><span>1.5</span><span>2</span><span>3</span><span>5</span><span>10</span><span>20</span></div></section>
+    <section class="box"><div class="cap">BEST AT <small>MHz</small></div><b id="best">--</b></section>
+    <section class="box"><div class="cap">UNDER SWR 2 <small id="wide"></small></div><b id="under">--</b></section>
+    <section class="box two"><div class="cap">THE ANTENNA THERE <small id="z-word"></small></div><div class="pair"><b id="z">--</b><b id="hint"></b></div></section>
+  </div>
+  <div class="col">
+    <section class="box plot main"><div class="cap">SWR <small>lower is better; point at it to read a spot</small></div><canvas id="c-swr"></canvas></section>
+    <div class="low">
+      <section class="box plot"><div class="cap">HEARING <small>dB over the hiss</small></div><canvas id="c-hear"></canvas></section>
+      <section class="box plot"><div class="cap">THE WAVE <small id="wave-at"></small></div><canvas id="c-wave"></canvas></section>
+    </div>
+  </div>
+  <div class="col right">
+    <section class="box plot smith"><div class="cap">SMITH CHART <small>the middle is a perfect 50 ohms</small></div><canvas id="c-smith"></canvas></section>
+    <section class="box kept"><div class="cap">KEPT <small>SHOW lays one over the live one</small></div>
+      <form class="save" id="save"><input id="name" maxlength="60" placeholder="name this antenna" aria-label="a name for what is measured"><button class="sb">KEEP</button></form>
+      <div class="runs" id="runs"></div></section>
+  </div>
+</main>
+<main class="jobs" id="face-jobs" hidden>
+  <div class="picks" id="job-menu"></div>
+  <section class="box job"><p class="none" id="job-none">Pick a job.</p>
+    <div class="jobhead" id="job-head"><button class="sb" id="job-back">BACK</button><h2 id="job-name"></h2><span id="job-hint"></span></div>
+    <div class="asks" id="job-asks"></div>
+    <div class="jobkeys" id="job-keys"></div>
+    <p class="say bad" id="job-told" hidden></p>
+    <div class="answer2" id="job-answer"></div>
+    <div class="jobchart" id="job-chart" hidden><div class="cap" id="job-chart-name"></div><canvas id="c-job"></canvas></div></section>
+</main>
+<main class="unit" id="face-nano" hidden>
+  <div class="room"><div id="case">
+    <div class="plugs"><span class="plug"><i></i>CH0</span><span class="plug"><i></i>CH1</span></div>
+    <div class="front"><canvas id="glass" width="480" height="320" aria-label="the unit's screen: tap it as on the real one"></canvas><div class="foot"><span>HOMEBREW VNA</span><small>works like a NanoVNA</small></div></div>
+  </div></div>
+  <div class="col">
+    <section class="box"><div class="cap">THE LEVER</div><div class="keys three"><button class="sb" data-lever="left" aria-label="lever to the left">&#9664;</button><button class="sb" data-lever="press">PRESS</button><button class="sb" data-lever="right" aria-label="lever to the right">&#9654;</button></div>
+      <p class="say">The arrow keys, Enter and the mouse wheel do the same.</p></section>
+    <section class="box"><div class="cap">WHICH ONE <small id="unit-now"></small></div><div class="keys three"><button class="sb" data-model="H">H</button><button class="sb" data-model="H4">H4</button><button class="sb" id="unit-power">ON</button></div>
+      <p class="say warn" id="unit-past" hidden></p></section>
+    <section class="box tips"><div class="cap">WHERE TO TAP</div>
+      <dl><dt>anywhere</dt><dd>the menu</dd><dt>a marker</dt><dd>slide it along its curve</dd><dt>START or STOP</dt><dd>once: the lever moves it; again: type it in</dd><dt>left edge</dt><dd>moves the curve up or down, or stretches it</dd><dt>bottom, middle</dt><dd>keeps a picture of the screen</dd></dl></section>
+  </div>
+</main>
+<script type="module" src="/bench.js"></script></body></html>

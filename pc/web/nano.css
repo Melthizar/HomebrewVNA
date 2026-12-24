@@ -1,0 +1,22 @@
+/* The NanoVNA look-alike's face: the unit in its case, its keys and a few hints beside it.
+   Code written by Anthropic's Claude Opus. */
+.unit { flex: 1 1 0; min-height: 0; display: grid; grid-template-columns: minmax(0, 1fr) 316px; gap: 10px; padding: 10px; }
+.room { display: grid; place-items: center; min-width: 0; min-height: 0; overflow: hidden; }
+#case { display: flex; align-items: center; }
+.front { background: linear-gradient(180deg, #2a2c30 0%, #1c1d20 100%); border: 1px solid #44484f; border-radius: 18px; padding: 22px 22px 0; }
+#glass { display: block; background: #000; border-radius: 3px; image-rendering: pixelated; touch-action: none; cursor: pointer; }
+.foot { height: 44px; display: flex; align-items: center; justify-content: space-between; gap: 12px; font: 700 12px/16px var(--font); letter-spacing: .14em; color: #b9c0c9; }
+.foot small { font: 600 12px/16px var(--font); letter-spacing: 0; color: var(--text-dim); }
+/* the two plugs at its left side */
+.plugs { align-self: stretch; display: flex; flex-direction: column; justify-content: space-around; padding: 40px 0 80px; flex: none; width: 40px; }
+.plug { display: grid; justify-items: end; gap: 6px; font: 700 11px/14px var(--font); color: var(--text-dim); padding-right: 6px; }
+.plug i { display: block; width: 40px; height: 34px; margin-right: -6px; border-radius: 4px 0 0 4px; background: repeating-linear-gradient(90deg, #d9b75c 0 3px, #a8853a 3px 6px); border: 1px solid #7a6128; border-right: 0; }
+.keys.three { grid-template-columns: repeat(3, minmax(0, 1fr)); } .keys.three .sb { height: 40px; font-size: 13px; letter-spacing: .04em; touch-action: none; }
+.say.warn { color: var(--warn); }
+.tips dl { margin: 0; display: grid; grid-template-columns: 104px minmax(0, 1fr); gap: 7px 12px; font-size: 13px; line-height: 18px; } .tips dt { color: var(--text); } .tips dd { margin: 0; color: var(--text-dim); }
+
+@media (max-width: 1240px) { .unit { grid-template-columns: minmax(0, 1fr); flex: none; } .unit .col { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); } .tips { grid-column: 1 / -1; } }
+@media (max-width: 760px) {
+  .unit .col { grid-template-columns: minmax(0, 1fr); } #case.narrow { flex-direction: column; } #case.narrow .plugs { display: none; } #case.narrow .front { padding: 12px 12px 0; border-radius: 14px; }
+  .top .views { flex-wrap: wrap; }
+}

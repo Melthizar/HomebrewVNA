@@ -1,0 +1,44 @@
+/* The jobs' face: the list of jobs at the left, one job and its big answer beside it.
+   Code written by Anthropic's Claude Opus. */
+.jobs { flex: 1 1 0; min-height: 0; display: grid; grid-template-columns: 316px minmax(0, 1fr); gap: 10px; padding: 10px; }
+.picks { display: flex; flex-direction: column; gap: 8px; overflow-y: auto; scrollbar-width: thin; }
+.pick { display: grid; gap: 2px; text-align: left; padding: 10px 14px; border: 1px solid var(--frame-edge); border-radius: 6px; background: var(--row); color: var(--text); font: 14px/19px var(--font); cursor: pointer; }
+.pick b { font: 700 14px/19px var(--font); letter-spacing: .06em; } .pick span { color: var(--text-dim); font-size: 13px; line-height: 17px; }
+.pick:hover { background: var(--row-hi); } .pick.lit { border-color: #4a515c; background: var(--sel); } .pick.lit b { color: var(--on); }
+.job { display: flex; flex-direction: column; gap: 14px; padding: 16px 18px; overflow-y: auto; scrollbar-width: thin; }
+.jobhead { display: flex; align-items: center; gap: 14px; } .jobhead h2 { margin: 0; font: 800 18px/24px var(--font); letter-spacing: .12em; } .jobhead span { color: var(--text-dim); font-size: 14px; line-height: 19px; min-width: 0; }
+#job-back { display: none; }
+.asks { display: flex; flex-wrap: wrap; gap: 12px 16px; } .asks label { font-size: 12px; line-height: 16px; color: var(--text-dim); display: grid; gap: 4px; width: 190px; }
+.asks input, .asks select { height: 36px; width: 100%; padding: 0 10px; border: 1px solid var(--frame-edge); border-radius: 6px; background: #0c0d0f; color: var(--text); font: 600 15px var(--font-num); min-width: 0; }
+.answer2 { display: grid; gap: 14px; align-content: start; flex: none; }
+.big .cap { font-size: 13px; letter-spacing: .1em; text-transform: none; }
+.number { display: flex; align-items: center; gap: 18px; min-width: 0; } .number b { font: 600 128px/132px var(--font-num); font-variant-numeric: tabular-nums; } .number small { font: 600 40px/44px var(--font-num); color: var(--text-dim); margin-left: -8px; align-self: end; padding-bottom: 14px; }
+.side { display: grid; gap: 12px; } .word { font: 700 26px/30px var(--font); letter-spacing: .04em; }
+.squares { display: inline-flex; gap: 6px; } .squares i { width: 18px; height: 18px; border-radius: 3px; background: #2b2f36; }
+.headline { font: 700 30px/38px var(--font); letter-spacing: .02em; margin-top: 6px; overflow-wrap: anywhere; }
+.say2 { display: grid; gap: 2px; padding: 10px 14px; border: 1px solid var(--frame-edge); border-radius: 6px; background: var(--row); } .say2 b { font: 700 18px/24px var(--font); letter-spacing: .03em; } .say2 span { color: var(--text-dim); font-size: 14px; line-height: 19px; }
+.facts { margin: 0; display: grid; grid-template-columns: max-content minmax(0, 1fr); gap: 6px 22px; font-size: 15px; line-height: 21px; } .facts dt { color: var(--text-dim); } .facts dd { margin: 0; }
+.lines { display: grid; gap: 8px; } .lines > div { display: grid; grid-template-columns: minmax(0, 1fr) max-content; gap: 14px; align-items: center; padding: 10px 14px; border: 1px solid var(--frame-edge); border-radius: 6px; background: var(--row); }
+.lines p { margin: 0; font-size: 15px; line-height: 21px; }
+.way { display: grid; gap: 6px; padding: 12px 14px; border: 1px solid var(--frame-edge); border-radius: 6px; background: var(--row); } .wayhead { display: flex; justify-content: space-between; gap: 14px; font-size: 16px; line-height: 22px; } .way p { margin: 0; font-size: 14px; line-height: 20px; color: var(--text-dim); }
+.then { font: 600 18px/22px var(--font-num); white-space: nowrap; }
+.rows { display: grid; gap: 6px; } .bandrow { display: grid; grid-template-columns: 116px minmax(0, 1fr) max-content; gap: 14px; align-items: center; min-height: 40px; padding: 6px 14px; border: 1px solid var(--frame-edge); border-radius: 6px; background: var(--row); color: var(--text); font: 15px/20px var(--font); text-align: left; }
+button.bandrow { cursor: pointer; } button.bandrow:hover { background: var(--row-hi); }
+.steps { display: grid; gap: 6px; } .stepline { display: grid; grid-template-columns: 20px 110px minmax(0, 1fr); gap: 12px; align-items: center; min-height: 40px; padding: 6px 14px; border: 1px solid var(--frame-edge); border-radius: 6px; background: var(--row); }
+.when { margin: 0; font-size: 13px; }
+.jobchart { flex: 1 1 220px; min-height: 220px; display: flex; flex-direction: column; gap: 6px; } .jobchart canvas { flex: 1 1 0; width: 100%; height: 0; min-height: 0; display: block; }
+#job-told { margin: 0; }
+.jobkeys { display: flex; flex-wrap: wrap; gap: 12px; } .jobkeys .sb { height: 44px; padding: 0 20px; font-size: 14px; }
+
+@media (min-width: 1500px) {                                                                /* wide: the answer at the left, its picture beside it as high as there is room */
+  .job { display: grid; grid-template-columns: minmax(0, 760px) minmax(0, 1fr); grid-template-rows: max-content max-content max-content max-content minmax(0, 1fr); gap: 14px 26px; overflow: hidden; }
+  .job:has(.jobchart[hidden]) { grid-template-columns: minmax(0, 1000px); }
+  .jobhead, #job-none { grid-area: 1 / 1; } .asks { grid-area: 2 / 1; } .jobkeys { grid-area: 3 / 1; } #job-told { grid-area: 4 / 1; } .answer2 { grid-area: 5 / 1; overflow-y: auto; scrollbar-width: thin; padding-right: 6px; } .jobchart { grid-area: 1 / 2 / 6 / 3; }
+}
+@media (max-width: 1240px) { .jobs { flex: none; } .picks { overflow: visible; } .job { overflow: visible; } }
+@media (max-width: 760px) {                                                                 /* a phone: the list, or the job with a way back */
+  .jobs { grid-template-columns: minmax(0, 1fr); } .jobs.opened .picks { display: none; } .jobs:not(.opened) .job { display: none; }
+  #job-back { display: inline-flex; } .jobhead { flex-wrap: wrap; } .number b { font-size: 92px; line-height: 96px; } .number small { font-size: 30px; padding-bottom: 6px; } .number { flex-wrap: wrap; gap: 6px 16px; } .word { font-size: 20px; line-height: 24px; } .headline { font-size: 24px; line-height: 30px; }
+  .asks label { width: calc(50% - 8px); } .jobkeys .sb { flex: 1 1 40%; padding: 0 8px; font-size: 13px; } .lines > div { grid-template-columns: minmax(0, 1fr); justify-items: start; gap: 8px; } .facts { gap: 6px 14px; }
+  .bandrow { grid-template-columns: 74px minmax(0, 1fr) max-content; gap: 10px; padding: 6px 10px; }
+}

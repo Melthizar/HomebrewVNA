@@ -1,0 +1,116 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1060 790" width="1060" height="790" role="img" aria-label="Wiring picture: the Pico W from above, two resistors across it, two wires to the balun" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">
+<title>Wiring picture: the Pico W from above, two resistors across it, two wires to the balun</title>
+<rect x="1" y="1" width="1058" height="788" rx="10" fill="#ffffff" stroke="#c9d0d8" stroke-width="2"/>
+<text x="40" y="48" font-size="24" fill="#1d2126" text-anchor="start" font-weight="700">Homebrew VNA: wiring, seen from above</text>
+<rect x="125" y="90" width="270" height="650" rx="14" fill="#1f7a4a" stroke="#0f4f2e" stroke-width="3"/>
+<rect x="218" y="72" width="84" height="50" rx="6" fill="#c4cad1" stroke="#5b6673" stroke-width="2"/>
+<text x="260" y="104" font-size="15" fill="#1d2126" text-anchor="middle" font-weight="700">USB</text>
+<rect x="196" y="140" width="128" height="90" rx="6" fill="#cfd5db" stroke="#8b949e" stroke-width="2"/>
+<text x="260" y="190" font-size="16" fill="#5b6673" text-anchor="middle" font-weight="700">Wi-Fi</text>
+<circle cx="150" cy="128" r="8" fill="#d9b45a" stroke="#7d6a2a" stroke-width="1"/>
+<circle cx="370" cy="128" r="8" fill="#d9b45a" stroke="#7d6a2a" stroke-width="1"/>
+<circle cx="150" cy="159" r="8" fill="#d9b45a" stroke="#7d6a2a" stroke-width="1"/>
+<circle cx="370" cy="159" r="8" fill="#d9b45a" stroke="#7d6a2a" stroke-width="1"/>
+<circle cx="150" cy="190" r="8" fill="#d9b45a" stroke="#7d6a2a" stroke-width="1"/>
+<circle cx="370" cy="190" r="8" fill="#d9b45a" stroke="#7d6a2a" stroke-width="1"/>
+<circle cx="150" cy="221" r="8" fill="#d9b45a" stroke="#7d6a2a" stroke-width="1"/>
+<circle cx="370" cy="221" r="8" fill="#d9b45a" stroke="#7d6a2a" stroke-width="1"/>
+<circle cx="150" cy="252" r="8" fill="#d9b45a" stroke="#7d6a2a" stroke-width="1"/>
+<circle cx="370" cy="252" r="8" fill="#d9b45a" stroke="#7d6a2a" stroke-width="1"/>
+<circle cx="150" cy="283" r="8" fill="#d9b45a" stroke="#7d6a2a" stroke-width="1"/>
+<circle cx="370" cy="283" r="8" fill="#d9b45a" stroke="#7d6a2a" stroke-width="1"/>
+<circle cx="150" cy="314" r="8" fill="#d9b45a" stroke="#7d6a2a" stroke-width="1"/>
+<circle cx="370" cy="314" r="8" fill="#ffd34d" stroke="#1d2126" stroke-width="2.5"/>
+<text x="408" y="320" font-size="16" fill="#1d2126" text-anchor="start" font-weight="700">GP28 (34)</text>
+<circle cx="150" cy="345" r="8" fill="#d9b45a" stroke="#7d6a2a" stroke-width="1"/>
+<circle cx="370" cy="345" r="8" fill="#d9b45a" stroke="#7d6a2a" stroke-width="1"/>
+<circle cx="150" cy="376" r="8" fill="#d9b45a" stroke="#7d6a2a" stroke-width="1"/>
+<circle cx="370" cy="376" r="8" fill="#ffd34d" stroke="#1d2126" stroke-width="2.5"/>
+<text x="408" y="366" font-size="16" fill="#1d2126" text-anchor="start" font-weight="700">GP27 (32)</text>
+<circle cx="150" cy="407" r="8" fill="#d9b45a" stroke="#7d6a2a" stroke-width="1"/>
+<circle cx="370" cy="407" r="8" fill="#ffd34d" stroke="#1d2126" stroke-width="2.5"/>
+<text x="408" y="431" font-size="16" fill="#1d2126" text-anchor="start" font-weight="700">GP26 (31)</text>
+<circle cx="150" cy="438" r="8" fill="#d9b45a" stroke="#7d6a2a" stroke-width="1"/>
+<circle cx="370" cy="438" r="8" fill="#d9b45a" stroke="#7d6a2a" stroke-width="1"/>
+<circle cx="150" cy="469" r="8" fill="#d9b45a" stroke="#7d6a2a" stroke-width="1"/>
+<circle cx="370" cy="469" r="8" fill="#d9b45a" stroke="#7d6a2a" stroke-width="1"/>
+<circle cx="150" cy="500" r="8" fill="#d9b45a" stroke="#7d6a2a" stroke-width="1"/>
+<circle cx="370" cy="500" r="8" fill="#d9b45a" stroke="#7d6a2a" stroke-width="1"/>
+<circle cx="150" cy="531" r="8" fill="#d9b45a" stroke="#7d6a2a" stroke-width="1"/>
+<circle cx="370" cy="531" r="8" fill="#d9b45a" stroke="#7d6a2a" stroke-width="1"/>
+<circle cx="150" cy="562" r="8" fill="#d9b45a" stroke="#7d6a2a" stroke-width="1"/>
+<circle cx="370" cy="562" r="8" fill="#d9b45a" stroke="#7d6a2a" stroke-width="1"/>
+<circle cx="150" cy="593" r="8" fill="#d9b45a" stroke="#7d6a2a" stroke-width="1"/>
+<circle cx="370" cy="593" r="8" fill="#d9b45a" stroke="#7d6a2a" stroke-width="1"/>
+<circle cx="150" cy="624" r="8" fill="#ffd34d" stroke="#1d2126" stroke-width="2.5"/>
+<text x="112" y="630" font-size="16" fill="#1d2126" text-anchor="end" font-weight="700">GP13 (17)</text>
+<circle cx="370" cy="624" r="8" fill="#d9b45a" stroke="#7d6a2a" stroke-width="1"/>
+<circle cx="150" cy="655" r="8" fill="#d9b45a" stroke="#7d6a2a" stroke-width="1"/>
+<circle cx="370" cy="655" r="8" fill="#d9b45a" stroke="#7d6a2a" stroke-width="1"/>
+<circle cx="150" cy="686" r="8" fill="#ffd34d" stroke="#1d2126" stroke-width="2.5"/>
+<text x="112" y="692" font-size="16" fill="#1d2126" text-anchor="end" font-weight="700">GP14 (19)</text>
+<circle cx="370" cy="686" r="8" fill="#d9b45a" stroke="#7d6a2a" stroke-width="1"/>
+<circle cx="150" cy="717" r="8" fill="#ffd34d" stroke="#1d2126" stroke-width="2.5"/>
+<text x="112" y="723" font-size="16" fill="#1d2126" text-anchor="end" font-weight="700">GP15 (20)</text>
+<circle cx="370" cy="717" r="8" fill="#d9b45a" stroke="#7d6a2a" stroke-width="1"/>
+<text x="112" y="134" font-size="14" fill="#5b6673" text-anchor="end" font-weight="400">pin 1</text>
+<text x="408" y="134" font-size="14" fill="#5b6673" text-anchor="start" font-weight="400">pin 40</text>
+<polyline points="150.0,624.0 370.0,314.0" fill="none" stroke="#1f7a4a" stroke-width="8" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="150.0,624.0 370.0,314.0" fill="none" stroke="#f0962a" stroke-width="4.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="150.0,686.0 370.0,407.0" fill="none" stroke="#1f7a4a" stroke-width="8" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="150.0,686.0 370.0,407.0" fill="none" stroke="#d5dbe1" stroke-width="3.5" stroke-linejoin="round" stroke-linecap="round"/>
+<g transform="translate(178.6 649.7) rotate(-51.7)">
+<rect x="-37.0" y="-12" width="74" height="24" rx="10" fill="#7fb7dd" stroke="#1d2126" stroke-width="2"/>
+<rect x="-24" y="-11" width="6" height="22" fill="#7a4a21"/>
+<rect x="-13" y="-11" width="6" height="22" fill="#111111"/>
+<rect x="-2" y="-11" width="6" height="22" fill="#111111"/>
+<rect x="9" y="-11" width="6" height="22" fill="#7a4a21"/>
+<rect x="28" y="-11" width="6" height="22" fill="#7a4a21"/>
+</g>
+<polyline points="150.0,717.0 370.0,376.0" fill="none" stroke="#1f7a4a" stroke-width="8" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="150.0,717.0 370.0,376.0" fill="none" stroke="#d5dbe1" stroke-width="3.5" stroke-linejoin="round" stroke-linecap="round"/>
+<g transform="translate(341.4 420.3) rotate(-57.2)">
+<rect x="-37.0" y="-12" width="74" height="24" rx="10" fill="#7fb7dd" stroke="#1d2126" stroke-width="2"/>
+<rect x="-24" y="-11" width="6" height="22" fill="#7a4a21"/>
+<rect x="-13" y="-11" width="6" height="22" fill="#111111"/>
+<rect x="-2" y="-11" width="6" height="22" fill="#111111"/>
+<rect x="9" y="-11" width="6" height="22" fill="#7a4a21"/>
+<rect x="28" y="-11" width="6" height="22" fill="#7a4a21"/>
+</g>
+<circle cx="150" cy="624" r="5" fill="#ffd34d"/>
+<circle cx="150" cy="686" r="5" fill="#ffd34d"/>
+<circle cx="150" cy="717" r="5" fill="#ffd34d"/>
+<circle cx="370" cy="407" r="5" fill="#ffd34d"/>
+<circle cx="370" cy="376" r="5" fill="#ffd34d"/>
+<circle cx="370" cy="314" r="5" fill="#ffd34d"/>
+<polyline points="370.0,376.0 478.0,376.0 500.0,385.0 500.0,390.0 503.0,391.8 506.0,393.5 509.0,395.1 512.0,396.5 515.0,397.6 518.0,398.4 521.0,398.9 524.0,399.0 527.0,398.8 530.0,398.2 533.0,397.3 536.0,396.1 539.0,394.6 542.0,393.0 545.0,391.3 548.0,389.5 551.0,387.7 554.0,386.0 557.0,384.5 560.0,383.2 563.0,382.2 566.0,381.4 569.0,381.1 572.0,381.0 575.0,381.4 578.0,382.0 581.0,383.0 584.0,384.3 587.0,385.8 590.0,387.5 593.0,389.3 596.0,391.0 599.0,392.8 602.0,394.4 605.0,395.9 608.0,397.1 611.0,398.1 614.0,398.7 617.0,399.0 620.0,398.9 623.0,398.5 626.0,397.7 629.0,396.6 632.0,395.3 635.0,393.7 638.0,392.0 664.0,372.0 700.0,372.0" fill="none" stroke="#2a6fd6" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="370.0,407.0 478.0,407.0 500.0,397.0 500.0,390.0 503.0,388.2 506.0,386.5 509.0,384.9 512.0,383.5 515.0,382.4 518.0,381.6 521.0,381.1 524.0,381.0 527.0,381.2 530.0,381.8 533.0,382.7 536.0,383.9 539.0,385.4 542.0,387.0 545.0,388.7 548.0,390.5 551.0,392.3 554.0,394.0 557.0,395.5 560.0,396.8 563.0,397.8 566.0,398.6 569.0,398.9 572.0,399.0 575.0,398.6 578.0,398.0 581.0,397.0 584.0,395.7 587.0,394.2 590.0,392.5 593.0,390.7 596.0,389.0 599.0,387.2 602.0,385.6 605.0,384.1 608.0,382.9 611.0,381.9 614.0,381.3 617.0,381.0 620.0,381.1 623.0,381.5 626.0,382.3 629.0,383.4 632.0,384.7 635.0,386.3 638.0,388.0 664.0,412.0 700.0,412.0" fill="none" stroke="#d4362c" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="570" y="352" font-size="15" fill="#5b6673" text-anchor="middle" font-weight="400">2 to 4 inches,</text>
+<text x="570" y="370" font-size="15" fill="#5b6673" text-anchor="middle" font-weight="400">twisted</text>
+<rect x="738" y="312" width="180" height="160" rx="10" fill="#2b3036" stroke="#1d2126" stroke-width="3"/>
+<text x="828" y="386" font-size="20" fill="#ffffff" text-anchor="middle" font-weight="700">9 : 1 balun</text>
+<text x="828" y="410" font-size="14" fill="#c9d0d8" text-anchor="middle" font-weight="400">in its box</text>
+<rect x="694" y="348" width="46" height="90" rx="5" fill="#3fae5a" stroke="#1e6b33" stroke-width="2.5"/>
+<circle cx="717" cy="372" r="10" fill="#c4cad1" stroke="#1d2126" stroke-width="2"/><polyline points="711.0,368.0 723.0,376.0" fill="none" stroke="#1d2126" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="717" cy="412" r="10" fill="#c4cad1" stroke="#1d2126" stroke-width="2"/><polyline points="711.0,408.0 723.0,416.0" fill="none" stroke="#1d2126" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="918" y="372" width="44" height="40" rx="4" fill="#e2c35a" stroke="#8a7020" stroke-width="2.5"/>
+<text x="940" y="356" font-size="15" fill="#1d2126" text-anchor="middle" font-weight="700">SMA</text>
+<text x="972" y="440" font-size="15" fill="#1d2126" text-anchor="middle" font-weight="400">the antenna</text>
+<text x="717" y="334" font-size="14" fill="#5b6673" text-anchor="middle" font-weight="400">screws</text>
+<circle cx="488" cy="554" r="13" fill="#1d2126"/>
+<text x="488" y="559" font-size="15" fill="#ffffff" text-anchor="middle" font-weight="700">1</text>
+<text x="514" y="560" font-size="17" fill="#1d2126" text-anchor="start" font-weight="600">R1, 1 k: GP14 to GP26. R2, 1 k: GP15 to GP27.</text>
+<text x="514" y="582" font-size="15" fill="#5b6673" text-anchor="start" font-weight="400">They cross in the middle: they must not touch.</text>
+<circle cx="488" cy="610" r="13" fill="#1d2126"/>
+<text x="488" y="615" font-size="15" fill="#ffffff" text-anchor="middle" font-weight="700">2</text>
+<text x="514" y="616" font-size="17" fill="#1d2126" text-anchor="start" font-weight="600">The orange wire: GP13 to GP28.</text>
+<text x="514" y="638" font-size="15" fill="#5b6673" text-anchor="start" font-weight="400">Nothing else goes on it.</text>
+<circle cx="488" cy="666" r="13" fill="#1d2126"/>
+<text x="488" y="671" font-size="15" fill="#ffffff" text-anchor="middle" font-weight="700">3</text>
+<text x="514" y="672" font-size="17" fill="#1d2126" text-anchor="start" font-weight="600">The red and the blue wire: GP26 and GP27 to the two screws.</text>
+<text x="514" y="694" font-size="15" fill="#5b6673" text-anchor="start" font-weight="400">Which one goes to which screw does not matter.</text>
+<circle cx="488" cy="722" r="13" fill="#1d2126"/>
+<text x="488" y="727" font-size="15" fill="#ffffff" text-anchor="middle" font-weight="700">4</text>
+<text x="514" y="728" font-size="17" fill="#1d2126" text-anchor="start" font-weight="600">No wire goes to a ground pin.</text>
+<text x="514" y="750" font-size="15" fill="#5b6673" text-anchor="start" font-weight="400">The Pico needs only its USB cable.</text>
+</svg>
